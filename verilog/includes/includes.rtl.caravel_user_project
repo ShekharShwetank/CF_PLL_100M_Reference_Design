@@ -1,0 +1,12 @@
+# RTL simulation. cf_pll_sim_define.vh is included before the wrapper so
+# the SystemVerilog compile connects ref_pin instead of the catalog port ref.
+-v $(USER_PROJECT_VERILOG)/rtl/cf_pll_sim_define.vh
+-v $(USER_PROJECT_VERILOG)/rtl/user_project_wrapper.v
+-v $(USER_PROJECT_VERILOG)/rtl/pll_ctrl.v
+-v $(USER_PROJECT_VERILOG)/rtl/pll_refmux.v
+-v $(USER_PROJECT_VERILOG)/rtl/pll_lockmon.v
+-v $(USER_PROJECT_VERILOG)/rtl/pll_freqmeter.v
+-v $(USER_PROJECT_VERILOG)/rtl/pll_fm_chan.v
+-v $(USER_PROJECT_VERILOG)/rtl/pll_clkdiv.v
+-v $(USER_PROJECT_VERILOG)/rtl/cdc_sync2.v
+-v $(USER_PROJECT_VERILOG)/rtl/CF_PLL_100M_sim.v

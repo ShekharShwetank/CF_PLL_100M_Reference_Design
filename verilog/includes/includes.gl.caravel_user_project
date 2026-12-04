@@ -1,0 +1,8 @@
+# Gate-level pll_ctrl. The PLL leaf is still the behavioral model.
+-v $(USER_PROJECT_VERILOG)/rtl/cf_pll_sim_define.vh
+-v $(USER_PROJECT_VERILOG)/gl/user_project_wrapper.sim.v
+-v $(USER_PROJECT_VERILOG)/gl/pll_ctrl.v
+-v $(USER_PROJECT_VERILOG)/rtl/CF_PLL_100M_gl.v
+# Generated from verilog/rtl/user_defines.v by caravel/scripts/gen_gpio_defaults.py
+-v $(USER_PROJECT_VERILOG)/gl/caravel_core.v
+-v $(USER_PROJECT_VERILOG)/gl/gpio_defaults_block_*.v

@@ -1,0 +1,3 @@
+# SPDX-License-Identifier: Apache-2.0
+Tests:
+  - {name: pll_ref_uclk2, sim: RTL}

@@ -1,0 +1,10 @@
+# SPDX-License-Identifier: Apache-2.0
+includes:
+  - pll_smoke/pll_smoke.yaml
+  - pll_lock_wbclk/pll_lock_wbclk.yaml
+  - pll_ref_gpio/pll_ref_gpio.yaml
+  - pll_ref_uclk2/pll_ref_uclk2.yaml
+  - pll_sweep/pll_sweep.yaml
+  - pll_monitors/pll_monitors.yaml
+  - pll_supervisor/pll_supervisor.yaml
+  - pll_interlock/pll_interlock.yaml

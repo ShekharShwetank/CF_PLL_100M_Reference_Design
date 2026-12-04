@@ -1,0 +1,11 @@
+# Gate-level pll_ctrl plus the behavioral PLL model.
+# SPDX-License-Identifier: Apache-2.0
+Tests:
+  - {name: pll_smoke, sim: GL}
+  - {name: pll_lock_wbclk, sim: GL}
+  - {name: pll_ref_gpio, sim: GL}
+  - {name: pll_ref_uclk2, sim: GL}
+  - {name: pll_sweep, sim: GL}
+  - {name: pll_monitors, sim: GL}
+  - {name: pll_supervisor, sim: GL}
+  - {name: pll_interlock, sim: GL}
